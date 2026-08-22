@@ -84,4 +84,4 @@ AGPL-3.0
 
 ## Status
 
-🚧 **Pre-development** — Architecture planning phase. No code yet.
+> **✅ Active — code lives in the monorepo.** The wallet app is developed in [`saasclawai-org/quartz`](https://github.com/saasclawai-org/quartz) under `android/` (BLE + BIP-39 software wallet, current release v0.2.5). This repo holds the architecture notes only.
